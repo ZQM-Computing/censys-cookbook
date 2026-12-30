@@ -27,6 +27,10 @@ A **Censys cookbook** — internet scanning data from the command line. Second-t
 
 Security researchers who query internet-wide scan data.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
